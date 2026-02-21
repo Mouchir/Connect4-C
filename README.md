@@ -7,8 +7,8 @@ I've used Windows Specific API's *#include <windows.h>* for **(SetConsoleOutputC
 
 
 ## 📸 Screenshots
-👉![***Board display at X time***](https://www.youtube.com/watch?v=2P9S29AWRUM)
+👉![Board display at X time](assets/game_state.png)
 
 
 ## 🎥 Gameplay Demo (includes mp4 Video)
-Click this link 👉![Gameplay Demo](assets/Gameplay_demo.mp4)
+Click this link 👉[Gameplay Demo](https://www.youtube.com/watch?v=2P9S29AWRUM)
